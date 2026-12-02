@@ -10,11 +10,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/starlight": "^0.43.2",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "astro-mermaid": "^2.2.1",
-    "mermaid": "^12.4.0",
+    "mermaid": "^12.4.1",
     "sharp": "^0.35.6"
   }
 }
